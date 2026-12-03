@@ -17,15 +17,15 @@ Thank you for contributing to **maestro-ci** (`ddtcorex/maestro-ci`) — reusabl
 
    Clones the caller branch + siblings into a CI-like sandbox and runs the exact pipeline (frozen install → build → test → lib contract → publish dry-run). See `scripts/rehearse.sh --help` for options.
 
-## Superpowers 3-Phase Workflow (AGENTS.md)
+## 3-Phase Workflow (AGENTS.md)
 
-Every change to this repository **MUST** follow the Superpowers skill workflow defined in `AGENTS.md`, in order:
+Every change to this repository **MUST** follow the 3-phase workflow defined in `AGENTS.md`, in order:
 
-1. **brainstorming** — explore intent, requirements, and design before writing code. Record the outcome in the PR description.
-2. **writing-plans** — turn the approved design into a task-by-task plan with exact test and implementation sketches. Plans are transient working files — delete them once the batch ships.
-3. **executing-plans** — implement task by task with strict **TDD** where applicable: write a failing test first, verify RED, implement, verify GREEN, then commit that task before starting the next. Do not commit while tests are red.
+1. **Brainstorm**: explore intent, requirements, and design before writing code. Record the outcome in the PR description.
+2. **Plan**: turn the approved design into a task-by-task plan with exact test and implementation sketches. Plans are transient working files, delete them once the batch ships.
+3. **Execute**: implement task by task with strict **TDD** where applicable: write a failing test first, verify RED, implement, verify GREEN, then commit that task before starting the next. Do not commit while tests are red.
 
-Do not skip ahead to implementation and do not bundle multiple TDD tasks into one commit during `executing-plans`. Describe durable outcomes in the PR body instead of committing dated spec/plan files.
+Do not skip ahead to implementation and do not bundle multiple TDD tasks into one commit during execution. Describe durable outcomes in the PR body instead of committing dated spec/plan files.
 
 ## Branch Naming
 
@@ -78,7 +78,7 @@ Do not claim verified/done/clean without having actually run the checks — be r
 
 1. Push your branch and open a PR into `master`.
 2. Fill out `.github/PULL_REQUEST_TEMPLATE.md` (Summary, Why, Changes, Validation, Linked Issues).
-3. Link the PR to the plan that produced it when the Superpowers workflow was used.
+3. Link the PR to the plan that produced it when the 3-phase workflow was used.
 4. After merging, callers must bump their pinned SHA to the new `master` commit to pick up the fix.
 
 ## Package Visibility
