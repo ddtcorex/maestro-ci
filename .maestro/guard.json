@@ -1,0 +1,6 @@
+{
+  "verify": [
+    "bash -n scripts/rehearse.sh scripts/publish-all.sh",
+    "python3 -c \"import glob,yaml; [yaml.safe_load(open(f)) for f in glob.glob('.github/workflows/*.yml')]\""
+  ]
+}
